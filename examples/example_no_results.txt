@@ -1,0 +1,10 @@
+================================================================================
+🛡️  AI Leak Api Guard - Safe Mode
+================================================================================
+⚠️  This tool NEVER shows, logs, or stores real API keys.
+
+🔍 Searching for: filename:super_secret_config
+📊 Max results: 5
+
+✅ No potential leaks found in the search results.
+This is good news! Keep your secrets safe. 🔒

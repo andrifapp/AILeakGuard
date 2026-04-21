@@ -1,0 +1,15 @@
+# Example .env file for AI Leak Api Guard
+# Copy this to .env and fill in your actual values
+
+# Your GitHub Personal Access Token
+# Get one at: https://github.com/settings/tokens
+# Required scopes: public_repo (or just read access for fine-grained tokens)
+GITHUB_TOKEN=ghp_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
+# Your GitHub username (optional, used in reports)
+# This helps attribute the tool to you when you report vulnerabilities
+GITHUB_USER=your_github_username
+
+# Example of a properly configured .env file:
+# GITHUB_TOKEN=ghp_1234567890abcdefghijklmnopqrstuvwxyz123
+# GITHUB_USER=johndoe

@@ -1,0 +1,95 @@
+================================================================================
+🛡️  AI Leak Api Guard - Safe Mode
+================================================================================
+⚠️  This tool NEVER shows, logs, or stores real API keys.
+
+🔍 Searching for: filename:claude_config_desktop
+📊 Max results: 3
+
+🚨 Found 3 potential leak(s) (Total matches: 47)
+================================================================================
+
+📍 Result #1
+   Repository : example-user/my-claude-project
+   File       : claude_config_desktop.json
+   Link       : https://github.com/example-user/my-claude-project/blob/main/claude_config_desktop.json
+   🔑 Type    : Potential API key or sensitive config (REDACTED)
+
+────────────────────────────────────────────────────────────────────────────────
+📋 COPY THE TEXT BELOW AND PASTE IT IN:
+   → https://github.com/example-user/my-claude-project/security/advisories/new
+   (Go to: Security tab → 'Report a vulnerability')
+────────────────────────────────────────────────────────────────────────────────
+**Private Vulnerability Report**
+
+Hello,
+
+I found what appears to be an exposed API key in your public repository using **AI Leak Api Guard**.
+
+**Repository:** example-user/my-claude-project
+**File:** claude_config_desktop.json
+**Link:** https://github.com/example-user/my-claude-project/blob/main/claude_config_desktop.json
+
+**Recommended Actions:**
+1. **Revoke the exposed key immediately** from your service provider
+2. Generate a new key
+3. Remove the key from your Git history using tools like:
+   - `git filter-repo` or `BFG Repo-Cleaner`
+4. Add the file to `.gitignore` to prevent future leaks
+5. Consider using environment variables or secret management tools
+
+**Why this matters:**
+Exposed API keys can be found and abused by automated scanners within minutes of being pushed to public repositories.
+
+---
+
+This was detected automatically by **AI Leak Api Guard**:
+→ https://github.com/yourusername/ai-leak-api-guard
+
+If this tool helped you secure your project, I would really appreciate a ⭐ star on the repository. It helps the tool reach more developers who need it.
+
+Thank you for keeping the AI community safe! 🙏
+
+---
+*This is a responsible disclosure. The actual key value was never logged, stored, or transmitted.*
+────────────────────────────────────────────────────────────────────────────────
+
+📍 Result #2
+   Repository : another-dev/config-backup
+   File       : configs/claude_config_desktop.json
+   Link       : https://github.com/another-dev/config-backup/blob/master/configs/claude_config_desktop.json
+   🔑 Type    : Potential API key or sensitive config (REDACTED)
+
+────────────────────────────────────────────────────────────────────────────────
+📋 COPY THE TEXT BELOW AND PASTE IT IN:
+   → https://github.com/another-dev/config-backup/security/advisories/new
+   (Go to: Security tab → 'Report a vulnerability')
+────────────────────────────────────────────────────────────────────────────────
+[Similar report for this repository...]
+────────────────────────────────────────────────────────────────────────────────
+
+📍 Result #3
+   Repository : test-org/dotfiles
+   File       : .config/claude_config_desktop.json
+   Link       : https://github.com/test-org/dotfiles/blob/main/.config/claude_config_desktop.json
+   🔑 Type    : Potential API key or sensitive config (REDACTED)
+
+────────────────────────────────────────────────────────────────────────────────
+📋 COPY THE TEXT BELOW AND PASTE IT IN:
+   → https://github.com/test-org/dotfiles/security/advisories/new
+   (Go to: Security tab → 'Report a vulnerability')
+────────────────────────────────────────────────────────────────────────────────
+[Similar report for this repository...]
+────────────────────────────────────────────────────────────────────────────────
+
+================================================================================
+✅ Scan complete!
+================================================================================
+
+💡 Tips:
+   • Always use private vulnerability reporting
+   • Be polite and helpful in your reports
+   • Give maintainers time to respond (48-72 hours)
+   • Never publicly disclose until the issue is fixed
+
+🙏 Thank you for making the developer community safer!
